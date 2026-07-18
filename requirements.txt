@@ -1,0 +1,11 @@
+# Ichimoku Strategy Suite — dependencies for Streamlit Community Cloud
+# plotly has been removed; the app uses Streamlit's built-in charts, so the
+# only non-default requirement is yfinance (for price/universe data).
+
+streamlit>=1.37
+pandas>=2.1,<2.3
+numpy>=1.26,<2.2
+yfinance>=0.2.40
+
+# Optional — enables the "Live auto-refresh" toggle; imported lazily, safe to drop.
+streamlit-autorefresh>=1.0.1
